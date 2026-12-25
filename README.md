@@ -6,7 +6,7 @@ Thai localization for Yakuza 6: The Song of Life (Steam): full main story, cutsc
 
 ## ดาวน์โหลด / Download
 
-ไปที่หน้า [Releases](../../releases/latest) → `Yakuza6-Thai-v1.5.zip` (ไฟล์เดียว มีตัวติดตั้ง + ตัวถอน)
+ไปที่หน้า [Releases](../../releases/latest) → `Yakuza6-Thai-v1.5.1.zip` (ไฟล์เดียว มีตัวติดตั้ง + ตัวถอน)
 
 ## ภาษาเกมใน Steam: English หรือ 日本語 ก็ได้ (ตั้งแต่ v1.5)
 
@@ -24,6 +24,8 @@ Thai localization for Yakuza 6: The Song of Life (Steam): full main story, cutsc
 
 ถ้า Windows เตือน "Windows protected your PC" ให้กด More info → Run anyway (ไฟล์ .bat ไม่ได้เซ็นชื่อ)
 
+ถ้าขึ้นว่า "ไฟล์ในแพ็กเกจหายไป" แปลว่าแอนตี้ไวรัสลบไฟล์ในโฟลเดอร์ที่แตกไว้ (เตือนผิด) — ตั้งข้อยกเว้นให้โฟลเดอร์นั้น แตก zip ใหม่ทั้งหมด แล้วรัน `ติดตั้ง.bat` อีกครั้ง ไฟล์เกมยังไม่ถูกแตะ
+
 **แบบวางทับเอง (ไม่รัน .bat):** ก๊อปโฟลเดอร์ `data` และไฟล์ `dinput8.dll` ไปวางทับในโฟลเดอร์เกม (`...\steamapps\common\Yakuza 6 - The Song of Life\`) → Replace
 ได้ข้อความไทยส่วนหลัก + ช่องไฟ แต่รูป UI (เมนูมือถือ, ป้ายมินิเกม ฯลฯ) จะยังเป็นญี่ปุ่น และข้อความระบบ talk (ตัวเลือกสนทนา/prompt มินิเกม/บาร์สแน็ค) กับป้ายในคัตซีนยังไม่เป็นไทย — สามส่วนนี้ต้องติดตั้งผ่าน `ติดตั้ง.bat`
 
@@ -31,7 +33,7 @@ Thai localization for Yakuza 6: The Song of Life (Steam): full main story, cutsc
 
 ## การถอน / Uninstall
 
-- `ถอนการติดตั้ง.bat` — คืนไฟล์ที่สำรองไว้ตอนติดตั้ง + ลบ `dinput8.dll`
+- `ถอนการติดตั้ง.bat` — คืนไฟล์ที่สำรองไว้ตอนติดตั้ง + ลบ `dinput8.dll` ของม็อดนี้ (ถ้าก่อนลงมี `dinput8.dll` ของม็อดอื่นอยู่ จะคืนตัวนั้นให้)
 - หรือ Steam → Properties → Installed Files → Verify integrity แล้วลบ `dinput8.dll` ในโฟลเดอร์เกมเอง (Steam ไม่ลบให้ เพราะไม่ใช่ไฟล์ของเกม)
 - อยากปิดเฉพาะตัวแก้ช่องไฟ: ลบ `dinput8.dll` อย่างเดียว ข้อความไทยยังอยู่
 
